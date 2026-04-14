@@ -1,0 +1,14 @@
+﻿@using EventEase.Models
+
+<div class="card p-3 m-2">
+    <h4>@Event.Title</h4>
+    <p>@Event.Location</p>
+    <p>@Event.Date.ToShortDateString()</p>
+
+    <input type="text" @bind="Event.Title" class="form-control" />
+</div>
+
+@code {
+    [Parameter]
+    public EventModel Event { get; set; } = new();
+}

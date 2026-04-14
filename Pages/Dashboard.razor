@@ -1,0 +1,13 @@
+﻿@page "/dashboard"
+@using EventEase.Components
+@using EventEase.Services
+@inject SessionStateService Session
+
+<h3>Dashboard</h3>
+
+@if (Session.IsLoggedIn)
+{
+    <p>Welcome back, <strong>@Session.UserName</strong>!</p>
+}
+
+<AttendanceTracker />

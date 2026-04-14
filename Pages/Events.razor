@@ -1,0 +1,17 @@
+﻿@page "/events"
+@using EventEase.Models
+@using EventEase.Components
+
+<h3>Events</h3>
+
+<EventCard Event="sampleEvent" />
+
+@code {
+    private EventModel sampleEvent = new()
+    {
+        Title = "Tech Meetup",
+        Location = "Belgrade",
+        Date = DateTime.Now.AddDays(5),
+        Attendees = 20
+    };
+}

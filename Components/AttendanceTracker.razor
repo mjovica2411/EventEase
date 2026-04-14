@@ -1,0 +1,14 @@
+﻿<h4>Attendance Tracker</h4>
+
+<p>Attendees: @count</p>
+
+<button class="btn btn-success" @onclick="Increase">+</button>
+
+@code {
+    private int count = 0;
+
+    private void Increase()
+    {
+        count++;
+    }
+}
